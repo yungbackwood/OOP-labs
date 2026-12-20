@@ -1,0 +1,23 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+# Папки сборки
+Debug/
+Release/
+x64/
+x86/
+# Бинарные и промежуточные файлы
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.idb
+*.ipdb
+*.iobj
+*.tlog
+*.log
+*.dll
+*.lib
+*.a
